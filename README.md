@@ -1,14 +1,14 @@
 # Lern-Animationen Ausbildung Elektrotechnik
 
-77 interaktive Lern-Animationen im WAGO-Design („Ausbildung-interaktiv“) für Auszubildende (M, EBT, EAT, EGS), Vorbereitung auf die Abschlussprüfung Teil 1 und 2.
+77 interaktive Lern-Animationen im WAGO-Design („Ausbildung-interaktiv“) für Auszubildende (MT, EBT, EAT, EGS), Vorbereitung auf die Abschlussprüfung Teil 1 und 2.
 
 - Jede Datei in `animationen/` ist eigenständig (HTML, CSS, JavaScript in einer Datei).
 - Keine externen Abhängigkeiten: kein CDN, keine Web-Schriften, keine Cookies, kein Tracking, keine Netzwerkzugriffe.
-- `index.html` ist die Übersichtsseite mit Suche und Filter nach Beruf (M, EBT, EAT, EGS).
+- `index.html` ist die Übersichtsseite mit Suche, Themenfeldern (mit Icons) und Filtern nach Beruf (MT, EBT, EAT, EGS) und Prüfungsteil (Teil 1, Teil 2).
 
 ## Hochladen
 
-Den Inhalt des ZIP-Ordners so ins Hauptverzeichnis des Repositorys legen, dass `index.html`, `README.md`, `NUTZUNGSRECHT.md` und der Ordner `animationen/` direkt oben liegen (nicht in einem Unterordner). Für GitHub Pages: Settings → Pages → Branch `main`, Ordner `/ (root)`.
+Den Inhalt des ZIP-Ordners so ins Hauptverzeichnis des Repositorys legen, dass `index.html`, `README.md`, `LIZENZ.md` und der Ordner `animationen/` direkt oben liegen (nicht in einem Unterordner). Für GitHub Pages: Settings → Pages → Branch `main`, Ordner `/ (root)`.
 
 ## Bereitstellung
 
@@ -20,4 +20,4 @@ Autor: Marco Deibele. Die Dateien werden außerhalb dieses Repositorys gepflegt 
 
 ## Nutzung
 
-Siehe `NUTZUNGSRECHT.md`.
+CC BY 4.0, siehe `LIZENZ.md`. Hinweis „Bereitgestellt von Deibele Bildung“ beibehalten.
