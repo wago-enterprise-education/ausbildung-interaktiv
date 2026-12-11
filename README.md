@@ -1,6 +1,6 @@
 # Lern-Animationen Ausbildung Elektrotechnik
 
-77 interaktive Lern-Animationen im WAGO-Design („Ausbildung-interaktiv“) für Auszubildende (MT, EBT, EAT, EGS), Vorbereitung auf die Abschlussprüfung Teil 1 und 2.
+87 interaktive Lern-Animationen im WAGO-Design („Ausbildung-interaktiv“) für Auszubildende (MT, EBT, EAT, EGS), Vorbereitung auf die Abschlussprüfung Teil 1 und 2.
 
 - Jede Datei in `animationen/` ist eigenständig (HTML, CSS, JavaScript in einer Datei).
 - Keine externen Abhängigkeiten: kein CDN, keine Web-Schriften, keine Cookies, kein Tracking, keine Netzwerkzugriffe.
